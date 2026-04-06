@@ -1,0 +1,13 @@
+# Persistent data (Large files)
+ollama_data/
+webui_data/
+
+# Secrets and environment
+.env
+.env.local
+
+# System/IDE logs
+*.log
+.DS_Store
+.idea/
+.vscode/
